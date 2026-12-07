@@ -42,8 +42,8 @@ void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   // Supabase initialize karein (apni credentials yahan dalein)
   await Supabase.initialize(
-    url: 'PASTE_SUPABASE_URL_HERE',
-    anonKey: 'PASTE_SUPABASE_ANON_KEY_HERE',
+    url: 'https://ymiakzzapyhybtoumtbx.supabase.co',
+    anonKey: 'sb_publishable_9AC4HbjXewYpiJGOGMPz_A_HKdVimOl',
   );
   await AppDesign.load();
   runApp(const MyApp());
