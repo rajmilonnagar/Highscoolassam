@@ -97,9 +97,9 @@ class _NoticeBannerState extends State<NoticeBanner> {
       icon = Icons.wb_twilight_rounded;
       col = const Color(0xFF7C3AED);
       lines = [
-        'Aaj jo padha, use ek baar revise kar lein',
-        'Kal ke test ki taiyari abhi se shuru karein',
-        'Important questions aaj hi dekh lein',
+        'আজি যি পঢ়িলোঁ, সেইটো আৰু এবাৰ আওঁৰাই লওঁ',
+        'কাইলৈৰ পৰীক্ষাৰ প্ৰস্তুতি এতিয়াৰ পৰাই আৰম্ভ কৰোঁ',
+        'গুৰুত্বপূৰ্ণ প্ৰশ্নবোৰ আজিৰ পৰাই চাই লওঁ',
       ];
     } else {
       en = 'Good Night';
