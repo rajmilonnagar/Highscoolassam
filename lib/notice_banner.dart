@@ -87,9 +87,9 @@ class _NoticeBannerState extends State<NoticeBanner> {
       icon = Icons.light_mode_rounded;
       col = const Color(0xFFEA580C);
       lines = [
-        'Thoda break lekar ek MCQ test try karein',
-        'Aaj kitna padha? Ek chapter aur dekhein',
-        'Pichhle chapter ke sawal ek baar dohra lein',
+        'অলপ জিৰণি লৈ এটা MCQ টেষ্ট চেষ্টা কৰোঁ।',
+        'আজি কিমান পঢ়িলা? আৰু এটা অধ্যায় চাওঁ নেকি?',
+        'আগৰ অধ্যায়ৰ প্ৰশ্নবোৰ এবাৰ দোহাৰি লওঁ',
       ];
     } else if (h >= 17 && h < 21) {
       en = 'Good Evening';
