@@ -107,9 +107,9 @@ class _NoticeBannerState extends State<NoticeBanner> {
       icon = Icons.nights_stay_rounded;
       col = const Color(0xFF4F46E5);
       lines = [
-        'Aaj ke liye ek topic aur, phir aaram karein',
-        'Neend poori lein, kal phir padhenge',
-        'Aaj ki mehnat ke liye shabash!',
+        'আজিৰ বাবে আৰু এটা বিষয়, তাৰ পিছত আৰাম কৰোঁ',
+        'টোপনি যাওক, কাইলৈ আকৌ পঢ়িব',
+        'আজিৰ কষ্টৰ বাবে বহুত ধন্যবাদ',
       ];
     }
 
