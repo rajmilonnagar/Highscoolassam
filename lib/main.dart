@@ -328,7 +328,7 @@ class _DeviceCheckScreenState extends State<DeviceCheckScreen>
       return _centerPage(
         icon: Icons.lock,
         title: ' এপটোত পঢ়িবলৈ মাহিলী ১০ টকা fees দিব লাগে, সম্পূৰ্ণ এমাহৰ বাবে। অনুগ্ৰহ কৰি peyment কৰক আৰু পঢ়ক। ধন্যবাদ',
-        subtitle: '₹${_price()} দিনত $periodDays এমাহৰ সুবিধা.',
+        subtitle: '₹${_price()} টকাত $periodDays  দিনৰ সুবিধা.',
         button: ElevatedButton(
           style: ElevatedButton.styleFrom(
               backgroundColor: AppDesign.brand,
