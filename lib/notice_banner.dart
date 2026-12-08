@@ -1,14 +1,6 @@
-// Ye file main.dart ka hissa (part) hai, isliye iska apna import nahi hai.
-// main.dart me imports ke neeche ye line honi chahiye:  part 'notice_banner.dart';
-part of 'main.dart';
 
-/// Pehli screen ke upar:
-///  1) Samay ke hisab se greeting (Good Morning / Afternoon / Evening / Night)
-///     aur roz badalne wali ek chhoti prerna wali line
-///  2) Admin ka likha notice / shubhkamna banner (Supabase `notices` table se)
+part of 'main.dart';
 class NoticeBanner extends StatefulWidget {
-  /// Medium chunne ke baad wali screen par medium ki row do (greeting uski bhasha me aayegi).
-  /// Pehli screen par null rakhein: tab sirf English greeting aur "sab medium" wale notice dikhte hain.
   final DbRow? medium;
   const NoticeBanner({super.key, this.medium});
 
@@ -48,7 +40,6 @@ class _NoticeBannerState extends State<NoticeBanner> {
         final e = DateTime.tryParse('${r['end_date'] ?? ''}');
         if (s != null && now.isBefore(s)) continue; // abhi shuru nahi hua
         if (e != null && now.isAfter(e.add(const Duration(days: 1)))) continue; // expire
-        // medium_id khali = sab ke liye, nahi to sirf usi medium ke liye
         final mid = r['medium_id'];
         if (mid != null && mid != widget.medium?['id']) continue;
         list.add(Map<String, dynamic>.from(r));
@@ -56,7 +47,6 @@ class _NoticeBannerState extends State<NoticeBanner> {
       if (!mounted) return;
       setState(() => _items = list);
     } catch (_) {
-      // Banner na aaye to koi baat nahi, greeting aur app chalte rahenge
     }
   }
 
@@ -71,9 +61,6 @@ class _NoticeBannerState extends State<NoticeBanner> {
     );
   }
 
-  // ---------------- Samay ke hisab se greeting ----------------
-  // Local bhasha ke shabd database ki `mediums` table se aate hain
-  // (greet_morning / greet_afternoon / greet_evening / greet_night). Khali ho to sirf English.
   Widget _greeting() {
     final now = DateTime.now();
     final h = now.hour;
@@ -128,8 +115,7 @@ class _NoticeBannerState extends State<NoticeBanner> {
 
     final native = '${widget.medium?[key] ?? ''}'.trim();
     final title = native.isEmpty ? en : '$en  ·  $native';
-
-    // Roz alag line (din ke number se), kuch save karne ki zarurat nahi
+    
     final dayOfYear = now.difference(DateTime(now.year, 1, 1)).inDays;
     final line = lines[dayOfYear % lines.length];
 
