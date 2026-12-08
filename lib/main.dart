@@ -327,7 +327,7 @@ class _DeviceCheckScreenState extends State<DeviceCheckScreen>
     if (status == 'expired') {
       return _centerPage(
         icon: Icons.lock,
-        title: 'Aage padhne ke liye payment karein',
+        title: 'আমাৰ এপটোত পঢ়িবলৈ মাহিলী ১০ টকা মাচুল দিব লাগে, সম্পূৰ্ণ এমাহৰ বাবে। অনুগ্ৰহ কৰি পে'মেণ্ট (ধন পৰিশোধ) কৰক আৰু পঢ়ক। ধন্যবাদ',
         subtitle: '₹${_price()} me $periodDays din ka access.',
         button: ElevatedButton(
           style: ElevatedButton.styleFrom(
