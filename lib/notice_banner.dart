@@ -72,7 +72,7 @@ class _NoticeBannerState extends State<NoticeBanner> {
     late List<String> lines;
 
     if (h >= 5 && h < 12) {
-      en = 'Good Morning';
+      en = 'সুপ্ৰভাত';
       key = 'greet_morning';
       icon = Icons.wb_sunny_rounded;
       col = const Color(0xFFF59E0B);
@@ -82,7 +82,7 @@ class _NoticeBannerState extends State<NoticeBanner> {
         'আজি কমেও আৰু এটা ভিডিঅ’ চাওঁ',
       ];
     } else if (h >= 12 && h < 17) {
-      en = 'Good Afternoon';
+      en = 'শুভ দুপৰীয়া';
       key = 'greet_afternoon';
       icon = Icons.light_mode_rounded;
       col = const Color(0xFFEA580C);
@@ -92,7 +92,7 @@ class _NoticeBannerState extends State<NoticeBanner> {
         'আগৰ অধ্যায়ৰ প্ৰশ্নবোৰ এবাৰ দোহাৰি লওঁ',
       ];
     } else if (h >= 17 && h < 21) {
-      en = 'Good Evening';
+      en = 'শুভ সন্ধিয়া';
       key = 'greet_evening';
       icon = Icons.wb_twilight_rounded;
       col = const Color(0xFF7C3AED);
@@ -102,7 +102,7 @@ class _NoticeBannerState extends State<NoticeBanner> {
         'গুৰুত্বপূৰ্ণ প্ৰশ্নবোৰ আজিৰ পৰাই চাই লওঁ',
       ];
     } else {
-      en = 'Good Night';
+      en = 'শুভ ৰাত্ৰি';
       key = 'greet_night';
       icon = Icons.nights_stay_rounded;
       col = const Color(0xFF4F46E5);
