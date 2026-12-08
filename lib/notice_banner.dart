@@ -77,9 +77,9 @@ class _NoticeBannerState extends State<NoticeBanner> {
       icon = Icons.wb_sunny_rounded;
       col = const Color(0xFFF59E0B);
       lines = [
-        'Aaj ka pehla chapter padhkar din shuru karein',
-        'Chhota sa revision, bada fayda',
-        'Aaj kam se kam ek video zaroor dekhein',
+        'আজিৰ প্ৰথম অধ্যায়টো পঢ়ি আৰম্ভ কৰোঁ।',
+        'সৰু পুনৰীক্ষণৰ বৰ লাভ',
+        'আজি কমেও আৰু এটা ভিডিঅ’ চাওঁ',
       ];
     } else if (h >= 12 && h < 17) {
       en = 'Good Afternoon';
