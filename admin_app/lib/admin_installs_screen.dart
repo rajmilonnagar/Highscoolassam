@@ -216,6 +216,7 @@ class _InstallsScreenState extends State<InstallsScreen> {
                   'ID: ${d['device_id']}\n'
                   '${d['os_version'] ?? ''}  |  App: ${d['app_version'] ?? '-'}\n'
                   'Install: ${_dt(d['created_at']) == null ? '-' : _fmt(_dt(d['created_at'])!)}\n'
+                  'Widevine pehchan: ${(d['widevine_id'] ?? '').toString().isEmpty ? 'nahi (sirf Android ID)' : 'save hai'}\n'
                   'Aakhri baar khula: ${_dt(d['last_seen']) == null ? '-' : _fmt(_dt(d['last_seen'])!)}\n'
                   'Free (trial) tak: ${_dt(d['trial_until']) == null ? '-' : _fmtDate(_dt(d['trial_until'])!)}\n'
                   'Paid tak: ${_dt(d['paid_until']) == null ? '-' : _fmtDate(_dt(d['paid_until'])!)}\n'
@@ -514,4 +515,3 @@ class _InstallsScreenState extends State<InstallsScreen> {
     );
   }
 }
-
